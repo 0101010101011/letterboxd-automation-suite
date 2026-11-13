@@ -1,11 +1,11 @@
 {
   "messages": [
     {
-      "id": "msg_1793213158139_660",
-      "date": "2026-10-28",
+      "id": "v40_0_release",
+      "date": "2026-11-13",
       "type": "info",
-      "title": "Version 39.7 is here!",
-      "body": "Version 39.7 brings a sleek visual redesign across the dashboard, live grace-period unlocking in the Unfollower Finder, instant task stopping with zero lost progress, and enhanced connection stability. Update now!"
+      "title": "Version 40.0 is here!",
+      "body": "Version 40.0 brings customizable ambient weather effects, refined low-GPU glassmorphism, and film page quick-action buttons right below the poster. Enjoy instant frosted glass tooltips, luminous stale list warnings, smart layout coordination, and smoother rendering across the dashboard!"
     }
   ]
 }
