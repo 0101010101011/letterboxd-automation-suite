@@ -1,4 +1,13 @@
 {
+  "40.0": [
+    "Ambient Atmosphere Engine: Added customizable background effects (Snow, Autumn Leaves, and Rain) toggled via a new header button, featuring an automatic watchdog that pauses effects on low framerates or battery-saver mode.",
+    "Refined Glassmorphism: Transparency effects now render smoother with lower GPU usage and can be toggled from the header, alongside a complete redesign of all buttons and toggles to luminous frosted glass.",
+    "Movie Page Quick Actions: Added a new \"Follow Film Fans\" button on Letterboxd film pages and moved both quick-action buttons from the sidebar directly beneath the poster for faster access.",
+    "Unified Glass Tooltips: Replaced ugly browser-default tooltips across all icons, badges, and charts with instant, floating frosted glass popovers.",
+    "Luminous Stale List Alert: Stale Engagement List warnings now feature an ambient glowing card outline, an inline age pill (\"3 days old · Update recommended\"), and a pulsing tab indicator.",
+    "Smart Layout Coordination: The Engagement List and Log Drawer now adapt to each other dynamically, auto-clamping table height when the drawer opens to prevent overlap.",
+    "Stability & Fixes: Improved narrow-screen responsiveness, resolved Google Translate interference on non-English setups, and enhanced background task reliability."
+  ],
   "39.7": [
     "- Extensive visual overhaul: Redesigned the task progress card and account stats charts, modernized the Welcome setup dialogs, and brought a cleaner, cohesive look to the navigation bar, Engagement List, and header buttons.",
     "- In the Unfollower Finder, accounts whose protection expires while you're viewing the list now automatically unlock, select themselves, and float to the top with a gentle highlight animation.",
