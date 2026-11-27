@@ -1,11 +1,11 @@
 {
   "messages": [
     {
-      "id": "v40_0_release",
-      "date": "2026-11-13",
+      "id": "v41_0_release",
+      "date": "2026-11-27",
       "type": "info",
-      "title": "Version 40.0 is here!",
-      "body": "Version 40.0 brings customizable ambient weather effects, refined low-GPU glassmorphism, and film page quick-action buttons right below the poster. Enjoy instant frosted glass tooltips, luminous stale list warnings, smart layout coordination, and smoother rendering across the dashboard!"
+      "title": "Version 41.0 is here!",
+      "body": "Version 41.0 is here with powerful new one-click automation and a cleaner, faster interface! Run your common daily tasks automatically with the new customizable Daily Routine, and handle all recommended Unfollower Finder results in a single click with the new \"Process All\" button. Engaged users can now also be automatically excluded or re-included based on their reciprocation percentage (customizable under Engagement → Configure Filters…). Rounding out the update are redesigned, more compact header controls, upgraded ambient weather effects with smoother visuals, lower resource usage, and adjustable speed, plus various bug fixes and stability improvements. Update now to try it out!"
     }
   ]
 }
