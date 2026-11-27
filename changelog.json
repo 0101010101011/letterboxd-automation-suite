@@ -1,4 +1,12 @@
 {
+  "41.0": [
+    "- Added a customizable one-click Daily Routine to run your common daily tasks automatically.",
+    "- Added a \"Process All\" button to handle all recommended Unfollower Finder scan results in one click.",
+    "- Added automatic exclusion and re-inclusion of engaged users based on their reciprocation percentage (enable/disable or customize thresholds via Engagement → Configure Filters).",
+    "- Redesigned the top header controls to be more compact and intuitive.",
+    "- Upgraded ambient weather effects with better visuals, lower resource usage, and adjustable speed.",
+    "- Various bug fixes and stability improvements."
+  ],
   "40.0": [
     "Ambient Atmosphere Engine: Added customizable background effects (Snow, Autumn Leaves, and Rain) toggled via a new header button, featuring an automatic watchdog that pauses effects on low framerates or battery-saver mode.",
     "Refined Glassmorphism: Transparency effects now render smoother with lower GPU usage and can be toggled from the header, alongside a complete redesign of all buttons and toggles to luminous frosted glass.",
