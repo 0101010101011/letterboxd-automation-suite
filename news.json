@@ -1,11 +1,11 @@
 {
   "messages": [
     {
-      "id": "v41_0_release",
-      "date": "2026-11-27",
+      "id": "v41_4_release",
+      "date": "2026-12-09",
       "type": "info",
-      "title": "Version 41.0 is here!",
-      "body": "Version 41.0 is here with powerful new one-click automation and a cleaner, faster interface! Run your common daily tasks automatically with the new customizable Daily Routine, and handle all recommended Unfollower Finder results in a single click with the new \"Process All\" button. Engaged users can now also be automatically excluded or re-included based on their reciprocation percentage (customizable under Engagement → Configure Filters…). Rounding out the update are redesigned, more compact header controls, upgraded ambient weather effects with smoother visuals, lower resource usage, and adjustable speed, plus various bug fixes and stability improvements. Update now to try it out!"
+      "title": "Version 41.4 is here!",
+      "body": "Version 41.4 is a focused polish update designed to make everything look sharper and run more smoothly. It brings a full Light Theme contrast and consistency overhaul, refreshed Unfollower Finder result lists, and a modernized Friend Liker prompt that lets you choose whether to skip excluded friends (while automatically skipping blocked users). Under the hood, we've fixed Daily Routine follow timeouts, optimized ambient effects for lighter CPU and battery usage, and made exports and backups more reliable. Update now for the best experience!"
     }
   ]
 }
