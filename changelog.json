@@ -1,4 +1,11 @@
 {
+  "41.4": [
+    "- Friend Liker now skips blocked users automatically and lets you choose whether to include or skip reviews from excluded friends",
+    "- Modernized the Friend Liker prompt and Unfollower Finder result lists with a cleaner layout and smoother processing updates",
+    "- Fixed a bug that caused Daily Routines to time out while following users",
+    "- Overhauled Light Theme contrast, colors, and consistency across the extension for better legibility",
+    "- Optimized ambient background effects for lower CPU and battery usage, and made CSV exports and backups more reliable"
+  ],
   "41.0": [
     "- Added a customizable one-click Daily Routine to run your common daily tasks automatically.",
     "- Added a \"Process All\" button to handle all recommended Unfollower Finder scan results in one click.",
