@@ -1,4 +1,11 @@
 {
+  "41.8": [
+    "- Upgraded ambient weather effects with log drawer surface physics (settling snow, skittering leaves, splashing rain), wind gusts, and cursor wake.",
+    "- Replaced \"Pipeline\" terminology with clearer \"1-Click Processing\" wording across the UI and logs.",
+    "- Improved log drawer scrolling to stay smoothly pinned to the bottom when resizing while yielding immediately on manual scroll.",
+    "- Added low-power, battery, and idle animation optimizations to reduce background CPU usage",
+    "- Extensive bug fixes, workflow hardening, and overall stability improvements."
+  ],
   "41.4": [
     "- Friend Liker now skips blocked users automatically and lets you choose whether to include or skip reviews from excluded friends.",
     "- Modernized the Friend Liker prompt and Unfollower Finder result lists with a cleaner layout and smoother processing updates.",
