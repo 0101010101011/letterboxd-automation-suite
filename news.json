@@ -1,11 +1,11 @@
 {
   "messages": [
     {
-      "id": "v41_4_release",
-      "date": "2026-12-09",
+      "id": "msg_1798187112120_137",
+      "date": "2026-12-25",
       "type": "info",
-      "title": "Version 41.4 is here!",
-      "body": "Version 41.4 is a focused polish update designed to make everything look sharper and run more smoothly. It brings a full Light Theme contrast and consistency overhaul, refreshed Unfollower Finder result lists, and a modernized Friend Liker prompt that lets you choose whether to skip excluded friends (while automatically skipping blocked users). Under the hood, we've fixed Daily Routine follow timeouts, optimized ambient effects for lighter CPU and battery usage, and made exports and backups more reliable. Update now for the best experience!"
+      "title": "Ho Ho Ho! Version 41.8 is here🎄",
+      "body": "Merry Christmas, everyone! To celebrate the holidays, we’ve wrapped up Version 41.8 and placed it under the tree for you. Just in time for winter, the ambient weather system got a major upgrade. Try turning on Snow mode and watch snowflakes drift through wind gusts, react to your cursor, and softly settle and melt right along the edge of the log drawer (autumn leaves and rain interact with it too!). Under the wrapping paper, you’ll also find clearer \"1-Click Processing\" wording, smoother log drawer scrolling, better battery efficiency, and a wide sweep of stability and bug fixes across the extension. Thank you for an amazing year. Enjoy the update and have a wonderful Christmas!"
     }
   ]
 }
